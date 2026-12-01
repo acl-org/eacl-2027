@@ -25,7 +25,7 @@ _Note: All deadlines are 11:59PM UTC-12:00 ("anywhere on Earth")._
 
 <div class="notice--info" markdown="1">
   <h2 id="contact-directory">Got any questions?</h2>
-  Check the <a href="https://docs.google.com/document/d/e/2PACX-1vTvmS8oyD5-J3fZJrVA5aV_OZMZ23pOGGhxDcVmrAwNBjDT9_7SrKTmDtRUUb9r4A/pub">FAQ</a> for answers to common questions. For anything else, see the <a href="{{ '/committees/contact-directory/' | relative_url }}">contact directory</a> for the right email address.
+  Check the <a href="https://docs.google.com/document/d/17LE0yQfcvaRTAKy4KDryXaBrGGtHreIf/preview">FAQ</a> for answers to common questions. For anything else, see the <a href="{{ '/committees/contact-directory/' | relative_url }}">contact directory</a> for the right email address.
 </div>
 
 <div class="notice--info" markdown="1">
