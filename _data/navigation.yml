@@ -42,8 +42,10 @@ committee:
 attending:
   - title: Participant Information
     children:
-      - title: Venue
+      - title: "Venue & Travel"
         url: /participants/venue/
+      - title: "About Athens"
+        url: /participants/about-athens/
       - title: Visa
         url: /participants/visa/
       - title: "Contact Directory"
