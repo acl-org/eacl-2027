@@ -3,7 +3,7 @@ title: "Venue & Travel"
 layout: single
 permalink: /participants/venue/
 sidebar:
-  nav: attending
+  nav: venue
 toc: true
 toc_sticky: true
 toc_label: "On this page"
