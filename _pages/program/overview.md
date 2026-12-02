@@ -22,4 +22,4 @@ Schedule to be announced.
 
 ## Saturday, March 13, 2027 - Sunday, March 14, 2027 - Tutorials and Workshops
 
-Schedule to be announced. See the [Workshops]({{ '/program/workshops/' | relative_url }}) page for the list of accepted workshops and their days.
+Schedule to be announced. See the [Tutorials]({{ '/program/tutorials/' | relative_url }}) and [Workshops]({{ '/program/workshops/' | relative_url }}) pages for the list of tutorials and accepted workshops and their days.
