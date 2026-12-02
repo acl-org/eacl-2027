@@ -297,6 +297,53 @@ To apply for a grant, please submit your application by January 21, 2027 (AoE). 
 
 Authors are encouraged to also apply for other schemes of financial support provided by EACL 2027, including [Diversity & Inclusion Subsidies]({{ '/calls/d-i-subsidies/' | relative_url }}) and [Student Volunteer Grant]({{ '/calls/student-volunteers/' | relative_url }}).
 
+## **Frequently Asked Questions**
+
+### Who can submit?
+The first author must be a current student (undergraduate or graduate) at the time of submission. The submission form requires proof of student status. Submissions without proof are desk rejected. We have received too many requests for exceptions and are unable to accommodate any more, so please do not email the Program Chairs about eligibility.
+
+### Do all authors have to be students?
+No. Only the first author must be a current student.
+
+### Can recent graduates submit?
+No. The first author must be a current student at the time of submission, even if the research was done during a PhD.
+
+### Can high school students submit?
+Yes, if they meet all other requirements in the Call for Papers and the Author Guidelines.
+
+### How many papers can I submit as first author?
+One. The only exception is one thesis proposal plus one research paper. If you exceed this limit, all of your submissions are desk rejected. To avoid this, withdraw the extra submissions yourself before the submission deadline.
+
+### Can I present virtually?
+Yes. Papers presented virtually will be published in the Findings of EACL 2027.
+
+### Does the mentorship program replace the workshop submission?
+No. Mentorship participants must also submit their paper to the workshop to have it reviewed.
+
+### Can I use mentorship while my paper is under review elsewhere?
+No. Mentorship is a pre-submission step to improve a paper, not a parallel review channel.
+
+### What format do thesis proposals use?
+The title must begin with “Thesis Proposal:”. The limit is 8 pages of content, with unlimited references and appendices.
+
+### Can a master’s student submit a systematic literature survey?
+Yes, if the master’s student is the first author.
+
+### Can I commit a paper from ARR or a paper rejected at the main conference?
+Yes, if it meets the SRW submission requirements, especially the first author being a student.
+
+### Can I submit my non-archival paper to other venues?
+Yes, as long as the other venue follows a similar double-submission policy.
+
+### What is the policy on AI writing assistance?
+We follow the ARR AI writing assistance policy. The core ideas, structure, analysis and conclusions must be the student’s own.
+
+### Does one of the authors need to be qualified to review, as at ARR?
+No. Authors do not need to be qualified reviewers or to register as reviewers in order to submit to the SRW.
+
+### Where do I send other questions?
+[eacl2027-srw@googlegroups.com](mailto:eacl2027-srw@googlegroups.com). Because of the number of earlier requests, we cannot make further eligibility exceptions.
+
 ## **Contact Information**
 
 For more information, please follow us on X/Twitter [@eacl\_srw](https://x.com/eacl_srw).  
