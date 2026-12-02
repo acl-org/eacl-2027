@@ -3,7 +3,7 @@ title: "About Athens"
 layout: single
 permalink: /participants/about-athens/
 sidebar:
-  nav: attending
+  nav: venue
 toc: true
 toc_sticky: true
 toc_label: "On this page"

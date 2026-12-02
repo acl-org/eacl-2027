@@ -5,6 +5,8 @@ main:
   - title: "Committee"
     url: /committees/organization/
   - title: "Participant Information"
+    url: /participants/visa/
+  - title: "Venue/Travel"
     url: /participants/venue/
   - title: "Program"
     url: /program/
@@ -42,16 +44,20 @@ committee:
 attending:
   - title: Participant Information
     children:
-      - title: "Venue & Travel"
-        url: /participants/venue/
-      - title: "About Athens"
-        url: /participants/about-athens/
       - title: Visa
         url: /participants/visa/
       - title: "FAQ"
         url: https://docs.google.com/document/d/17LE0yQfcvaRTAKy4KDryXaBrGGtHreIf/preview
       - title: "Contact Directory"
         url: /committees/contact-directory/
+
+venue:
+  - title: Venue/Travel
+    children:
+      - title: "Venue & Travel"
+        url: /participants/venue/
+      - title: "About Athens"
+        url: /participants/about-athens/
 
 program:
   - title: Programs
