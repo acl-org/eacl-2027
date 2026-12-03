@@ -29,6 +29,13 @@ The following workshops have been accepted as official EACL 2027 workshops. Room
 * **Organizers:** Marion Di Marco, Niyati Bafna, Aleksei Dorkin, Shu Okabe, Juan Antonio Pérez-Ortiz, Felipe Sánchez Martínez, Abishek Stephen, Tsedeniya Kinfe Temesgen and Alexander Fraser
 * **Description:** Many languages remain underrepresented in large language models (LLMs), resulting in limited performance on downstream tasks. However, many languages have other resources: dictionaries, grammars, morphological analyses, and other forms of annotated texts. LInDA studies how linguistic information can improve downstream applications.
 
+### ORACLE: Second Workshop on Open Reasoning Across Cultures & Languages
+_More information coming soon._
+
+### [International FrameNet Workshop 2027: Frame-Based Language Resources and Large Language Models Revisited](https://www.globalframenet.org/ifnw-2027)
+* **Organizers:** Tiago Torrent, Voula Giouli, Oliver Czulo, Kyoko Ohara and Haris Papageorgiou
+* **Description:** The workshop aims to foster an interdisciplinary dialog on recent advances in frame semantics, FrameNets, and frame-based approaches to language and knowledge representation, as well as their applications and explainability power in contemporary NLP and AI.
+
 ***
 
 ## Sunday, March 14, 2027
@@ -40,9 +47,6 @@ The following workshops have been accepted as official EACL 2027 workshops. Room
 ### [Slavic NLP 2027](https://bsnlp.cs.helsinki.fi/)
 * **Organizers:** Dimitar Dimitrov, Jakub Piskorski, Michał Marcińczuk, Arkadiusz Modzelewski, Preslav Nakov, Agata Savary and Roman Yangarber
 * **Description:** The goal of this Workshop is to bring together researchers from academia and industry working on NLP for Slavic languages. In particular, the Workshop aims to stimulate research and foster the creation of tools and resources for these languages. The Workshop will provide a forum for exchanging ideas, discussing current problems, and making the available resources more widely known.
-
-### ORACLE: Second Workshop on Open Reasoning Across Cultures & Languages
-_More information coming soon._
 
 ### SilkRoadNLP 2027: Advancing NLP for the Iranian Language Family
 _More information coming soon._
@@ -61,12 +65,3 @@ _More information coming soon._
 ### [VarDial 2027: The Fourteenth Workshop on NLP for Similar Languages, Varieties and Dialects](https://aclsigvar.org/vardial2027)
 * **Organizers:** Verena Blaschke, Yves Scherrer, Niyati Bafna, Tommi Jauhiainen, Alan Ramponi, Nikola Ljubešić, Marcos Zampieri, Preslav Nakov and Jörg Tiedemann
 * **Description:** VarDial is a well-established series of workshops promoting a forum for scholars working on a range of topics related to the study of diatopic language variation from a computational perspective. The workshop deals with computational methods and language resources for closely related languages, language varieties, and dialects.
-
-***
-
-## Off-site Workshop
-
-### [International FrameNet Workshop 2027: Frame-Based Language Resources and Large Language Models Revisited](https://www.globalframenet.org/ifnw-2027)
-* **Organizers:** Tiago Torrent, Voula Giouli, Oliver Czulo, Kyoko Ohara and Haris Papageorgiou
-* **Description:** The workshop aims to foster an interdisciplinary dialog on recent advances in frame semantics, FrameNets, and frame-based approaches to language and knowledge representation, as well as their applications and explainability power in contemporary NLP and AI.
-* **Location:** This workshop will be held at a separate venue (off-site).
