@@ -17,8 +17,9 @@ The following workshops have been accepted as official EACL 2027 workshops. Room
 * **Organizers:** Diego Alves, Yuri Bizzoni, Stefania Degaetano-Ortlieb, Anna Kazantseva, Janis Pagel and Stan Szpakowicz
 * **Description:** SIGHUM (LaTeCH-CLfL) 2027 is the eleventh in a series of meetings for NLP researchers who work with data from the broadly understood arts, humanities and social sciences, and for specialists in those disciplines who apply NLP techniques in their work.
 
-### The 8th Workshop on African Natural Language Processing (AfricaNLP)
-_More information coming soon._
+### [The 8th Workshop on African Natural Language Processing (AfricaNLP)](https://africanlp.github.io/2027/home)
+* **Organizers:** Shamsuddeen Hassan Muhammad, Constantine Lignos, Everlyn Asiko Chimoto, Clemencia Siro, Millicent Ochieng, Idris Abdulmumin, Atnafu Lambebo Tonja, Seid Muhie Yimam, Francois Meyer, Muhammad Abdul-Mageed, Sangyun Kwon, Tajuddeen Gwadabe, Israel Abebe Azime and AbdelRahim A. Elmadany
+* **Description:** AfricaNLP brings together researchers working on NLP for African languages. The 2027 theme, “From Research to Real-World AfricaNLP Applications,” focuses on turning African-language datasets, benchmarks and models into systems people use, covering real-world evaluation, compute constraints, data governance and long-term maintenance.
 
 ### [The 1st Multidisciplinary Workshop on NLP for Democracies (MultiDems)](https://sites.google.com/view/multidems/home)
 * **Organizers:** Salim Hafid, Pierre-Antoine Lequeu, Nazanin Shafiabadi, Eoghan Cunningham, Tanise Ceron, Laurène Cave, Carlo Santagiustina, Jean-Philippe Cointet, Paul Lerner, François Yvon, Benjamin Piwowarski and Gaël Lejeune
