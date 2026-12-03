@@ -55,7 +55,7 @@ _Note: All deadlines are 11:59PM UTC-12:00 ("anywhere on Earth")._
 
 <div class="notice--info" markdown="1">
   <h2 id="accepted-workshops">Accepted Workshops</h2>
-  The list of workshops accepted at EACL 2027 is now available on the <a href="{{ '/program/workshops/' | relative_url }}">Workshops page</a>. More details about each workshop will be added soon.
+  The list of workshops accepted at EACL 2027 is now available on the <a href="{{ '/program/workshops/' | relative_url }}">Workshops page</a>.
 </div>
 
 <div class="notice--info" markdown="1">
