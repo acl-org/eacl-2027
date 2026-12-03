@@ -6,12 +6,13 @@ sidebar:
   nav: program
 ---
 
-The following workshops have been accepted as official EACL 2027 workshops. Rooms and times will be announced soon, and further details for some workshops are still being finalized.
+The following workshops have been accepted as official EACL 2027 workshops. Rooms and times will be announced soon.
 
 ## Saturday, March 13, 2027
 
 ### [CHOMPS: Second Workshop on Confabulations, Hallucinations and Overgenerations in Multilingual and Precision-demanding Scenarios](https://chomps-workshop.github.io/)
 * **Organizers:** Aman Sinha, Chuyuan Li, Raúl Vázquez, Boya Zhang, Timothee Mickus, Nona Naderi, Jörg Tiedemann and Douglas Teodoro
+* **Description:** The CHOMPS workshop brings together researchers and practitioners to explore the causes, detection, and mitigation of hallucinations in Large Language Models (LLMs), with a focus on factual reliability, output controllability, and multilingual settings. This edition places special emphasis on challenges in high-risk applications, particularly the medical domain, bridging advances in research with real-world needs for trustworthy and inclusive AI.
 
 ### [SIGHUM (LaTeCH-CLfL) 2027: The 11th Joint SIGHUM Workshop on Computational Linguistics for Cultural Heritage, Social Sciences, Humanities and Literature](https://sighum.wordpress.com/sighum-2027/)
 * **Organizers:** Diego Alves, Yuri Bizzoni, Stefania Degaetano-Ortlieb, Anna Kazantseva, Janis Pagel and Stan Szpakowicz
@@ -29,8 +30,9 @@ The following workshops have been accepted as official EACL 2027 workshops. Room
 * **Organizers:** Marion Di Marco, Niyati Bafna, Aleksei Dorkin, Shu Okabe, Juan Antonio Pérez-Ortiz, Felipe Sánchez Martínez, Abishek Stephen, Tsedeniya Kinfe Temesgen and Alexander Fraser
 * **Description:** Many languages remain underrepresented in large language models (LLMs), resulting in limited performance on downstream tasks. However, many languages have other resources: dictionaries, grammars, morphological analyses, and other forms of annotated texts. LInDA studies how linguistic information can improve downstream applications.
 
-### ORACLE: Second Workshop on Open Reasoning Across Cultures & Languages
-_More information coming soon._
+### [ORACLE: Second Workshop on Open Reasoning Across Cultures & Languages](https://sites.google.com/view/workshoporacle2027)
+* **Organizers:** Leonardo Ranaldi, Federico Ranaldi, Giulia Pucci, Marco Valentino, Alexandra Birch and Fabio Massimo Zanzotto
+* **Description:** ORACLE is a forum for discussing new ideas and directions to advance Open Reasoning Across Cultures & Languages through transparent methods, reusable resources, and reproducible evaluation. By foregrounding transparency, openness, and reproducibility, ORACLE aims to catalyse research capable of interpreting and solving complex problems, opening the way for reliable, culturally aware reasoning at scale.
 
 ### [International FrameNet Workshop 2027: Frame-Based Language Resources and Large Language Models Revisited](https://www.globalframenet.org/ifnw-2027)
 * **Organizers:** Tiago Torrent, Voula Giouli, Oliver Czulo, Kyoko Ohara and Haris Papageorgiou
@@ -48,11 +50,13 @@ _More information coming soon._
 * **Organizers:** Dimitar Dimitrov, Jakub Piskorski, Michał Marcińczuk, Arkadiusz Modzelewski, Preslav Nakov, Agata Savary and Roman Yangarber
 * **Description:** The goal of this Workshop is to bring together researchers from academia and industry working on NLP for Slavic languages. In particular, the Workshop aims to stimulate research and foster the creation of tools and resources for these languages. The Workshop will provide a forum for exchanging ideas, discussing current problems, and making the available resources more widely known.
 
-### SilkRoadNLP 2027: Advancing NLP for the Iranian Language Family
-_More information coming soon._
+### [SilkRoadNLP 2027: Advancing NLP for the Iranian Language Family](https://www.silkroadnlp.org/)
+* **Organizers:** Rayyan Merchant, Karine Megerdoomian and Ehsaneddin Asgari
+* **Description:** SilkRoadNLP brings together researchers working on natural language processing, computational linguistics, and AI for the Iranian language family. We welcome work across all Iranian languages and varieties, spanning language resources, modeling, translation, speech, evaluation, and language technology.
 
 ### [The Third Workshop on Language Models for Low-Resource Languages](https://loreslm.github.io/)
-_More information coming soon._
+* **Organizers:** Hansi Hettiarachchi, Tharindu Ranasinghe, Alistair Plum, Damith Premasiri and Lasitha Uyangodage
+* **Description:** Neural language models have revolutionised natural language processing (NLP) and have provided state-of-the-art results for many tasks. However, their effectiveness is largely dependent on the pre-training resources. Therefore, language models (LMs) often struggle with low-resource languages in both training and evaluation. Recently, there has been a growing trend in developing and adopting LMs for low-resource languages. We aim to provide a forum for researchers to share and discuss their ongoing work on LMs for low-resource languages.
 
 ### [Field Matters: The Sixth Workshop on NLP Applications to Field Linguistics](https://field-matters.github.io/)
 * **Organizers:** Éric Le Ferrand, Elena Klyachko, Shu Okabe, Oleg Serikov, Ekaterina Voloshina and Karina Sheifer
