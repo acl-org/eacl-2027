@@ -206,7 +206,7 @@ All accepted papers and thesis proposals will be presented in **the main confere
 * **Pre-submission mentorship deadline**: November 6, 2026  
 * **Pre-submission mentorship feedback due**: December 5, 2026  
 * **Direct Workshop paper submission deadline**: December 15, 2026  
-* **ARR Commitment deadline**: December 22, 2027  
+* **ARR Commitment deadline**: December 22, 2026  
 * **Notification of acceptance**: January 5, 2027  
 * **Camera-ready papers due**: January 19, 2027  
 * **Grant application deadline**: January 21, 2027  
@@ -279,7 +279,7 @@ The submission link for the Pre-submission Mentorship Program is [https://openre
 There are two routes for paper submission:
 
 * **Direct Submission**: Papers should be submitted through OpenReview. Each paper will receive a minimum of three reviews. The review process follows the ARR review policy. The submission link is [https://openreview.net/group?id=eacl.org/EACL/2027/SRW](https://openreview.net/group?id=eacl.org/EACL/2027/SRW).  
-* **ACL Rolling Review (ARR) Papers**: Papers which have already been reviewed through the ARR system can be committed to the SRW. These papers will not be re-reviewed. Program Chairs will make acceptance decisions based on the ARR reviews and meta-reviews. ARR papers should be committed through OpenReview. When making a new submission, you will be able to specify the details of the ARR paper that you want to commit, including the OpenReview ID of your paper. The deadline for ARR commitment is December 22, 2027, which is well after the EACL main conference notification date (November 12, 2026). Papers rejected at the EACL main conference can be committed to the SRW if they meet the SRW submission requirements.  The commitment site link will be updated closer to the deadline.
+* **ACL Rolling Review (ARR) Papers**: Papers which have already been reviewed through the ARR system can be committed to the SRW. These papers will not be re-reviewed. Program Chairs will make acceptance decisions based on the ARR reviews and meta-reviews. ARR papers should be committed through OpenReview. When making a new submission, you will be able to specify the details of the ARR paper that you want to commit, including the OpenReview ID of your paper. The deadline for ARR commitment is December 22, 2026, which is well after the EACL main conference notification date (November 12, 2026). Papers rejected at the EACL main conference can be committed to the SRW if they meet the SRW submission requirements.  The commitment site link will be updated closer to the deadline.
 
 We require all authors to have an OpenReview account to submit their papers. If you do not have an OpenReview account, please create one at [https://openreview.net/signup](https://openreview.net/signup) well in advance of the submission deadline. We do not accept late submissions due to account creation issues except for exceptional circumstances.
 
