@@ -4,7 +4,7 @@ main:
     url: /calls/papers/
   - title: "Committee"
     url: /committees/organization/
-  - title: "Participant Information"
+  - title: "Participants Info"
     url: /participants/visa/
   - title: "Venue/Travel"
     url: /participants/venue/
