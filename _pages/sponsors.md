@@ -1,30 +1,20 @@
 ---
 title: Sponsors
 layout: single
-excerpt: "EACL 2026 Sponsorship"
+excerpt: "EACL 2027 Sponsorship"
 permalink: /sponsors/
 sidebar:
   nav: sponsors
 toc: false
-published: false
 ---
 
 
-EACL 2026 extends its deepest gratitude to all its sponsors. The conference could not take place without the invaluable support provided by these generous organizations. We sincerely thank them for their continued commitment to the NLP/CL community.
+EACL 2027 extends its deepest gratitude to all its sponsors. The conference could not take place without the invaluable support provided by these generous organizations. We sincerely thank them for their continued commitment to the NLP/CL community.
 
-If your organization is interested in sponsoring the EACL, please refer to our [**Sponsorship Booklet**]({{ "/assets/docs/Sponsorship brochure for ACL 2026 Conferences - 2026-02-05.pdf" | relative_url }}) for information about sponsorship rates and benefits. 
-For any questions regarding sponsorship, please email the EACL Sponsorship Chairs: **Laurent Besacier** ([laurent.besacier@naverlabs.com](mailto:laurent.besacier@naverlabs.com)) and **Yassine Benajiba** ([Yassine.benajiba@oracle.com](mailto:Yassine.benajiba@oracle.com)).
+If your organization is interested in sponsoring the EACL, please refer to our **Sponsorship Booklet** (coming soon) for information about sponsorship rates and benefits. 
+For any questions regarding sponsorship, please email the EACL Sponsorship Chairs: **Lucie Flek** ([flek@bit.uni-bonn.de](mailto:flek@bit.uni-bonn.de)) and **Pasquale Minervini** ([p.minervini@ed.ac.uk](mailto:p.minervini@ed.ac.uk)).
 
-<!-- <div style="text-align: center; margin-top: 20px; margin-bottom: 30px;">
-  <a class="btn btn--primary btn--large" href="{{ '/assets/docs/EACL2026-Sponsorship-Booklet.pdf' | relative_url }}" target="_blank" rel="noopener">
-    Download Sponsorship Booklet (PDF)
-  </a>
-</div> -->
-
-<div class="notice--warning" markdown="1">
-**Limited spots available!** The deadline to sponsor **EACL 2026** is **February 6, 2026**.
-</div>
-
+{% comment %}
 
 ## Platinum
 
@@ -86,6 +76,7 @@ For any questions regarding sponsorship, please email the EACL Sponsorship Chair
     </a>
   </div>
 </div>
+{% endcomment %}
 
 <!-- ## Diamond
 

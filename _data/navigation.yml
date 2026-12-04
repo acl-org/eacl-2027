@@ -4,12 +4,14 @@ main:
     url: /calls/papers/
   - title: "Committee"
     url: /committees/organization/
-  - title: "Participant Information"
+  - title: "Participants Info"
     url: /participants/visa/
   - title: "Venue/Travel"
     url: /participants/venue/
   - title: "Program"
     url: /program/
+  - title: "Sponsors"
+    url: /sponsors/
 
 calls:
   - title: Call for
