@@ -14,17 +14,19 @@ EACL 2027 extends its deepest gratitude to all its sponsors. The conference coul
 If your organization is interested in sponsoring the EACL, please refer to our **Sponsorship Booklet** (coming soon) for information about sponsorship rates and benefits. 
 For any questions regarding sponsorship, please email the EACL Sponsorship Chairs: **Lucie Flek** ([flek@bit.uni-bonn.de](mailto:flek@bit.uni-bonn.de)) and **Pasquale Minervini** ([p.minervini@ed.ac.uk](mailto:p.minervini@ed.ac.uk)).
 
-{% comment %}
+
 
 ## Platinum
 
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; align-items: center; margin-bottom: 40px;">
   <div class="sponsor-logo">
     <a href="https://megagon.ai/" target="_blank">
-      <img src="/assets/images/logos/megagon.jpg" alt="Megagon Labs" style="max-height: 150px; width: auto;">
+      <img src="{{ '/assets/images/sponsors/megagon-labs.png' | relative_url }}" alt="Megagon Labs" style="max-height: 150px; width: auto;">
     </a>
   </div>
 </div>
+
+{% comment %}
 
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; align-items: center; margin-bottom: 40px;">
   <div class="sponsor-logo">
