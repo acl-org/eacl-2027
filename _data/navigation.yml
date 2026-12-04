@@ -10,6 +10,8 @@ main:
     url: /participants/venue/
   - title: "Program"
     url: /program/
+  - title: "Sponsors"
+    url: /sponsors/
 
 calls:
   - title: Call for
