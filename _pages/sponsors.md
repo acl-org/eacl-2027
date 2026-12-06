@@ -11,9 +11,12 @@ toc: false
 
 EACL 2027 extends its deepest gratitude to all its sponsors. The conference could not take place without the invaluable support provided by these generous organizations. We sincerely thank them for their continued commitment to the NLP/CL community.
 
-If your organization is interested in sponsoring the EACL, please refer to our **Sponsorship Booklet** (coming soon) for information about sponsorship rates and benefits. 
+If your organization is interested in sponsoring the EACL, please refer to our [**Sponsorship Booklet**]({{ "/assets/docs/Sponsorship_brochure_for_ACL_2027_Conferences_-_2026-11-11.pdf" | relative_url }}) for information about sponsorship rates and benefits. 
 For any questions regarding sponsorship, please email the EACL Sponsorship Chairs: **Lucie Flek** ([flek@bit.uni-bonn.de](mailto:flek@bit.uni-bonn.de)) and **Pasquale Minervini** ([p.minervini@ed.ac.uk](mailto:p.minervini@ed.ac.uk)).
 
+<div class="notice--warning" markdown="1">
+**Limited spots available!** The deadline to sponsor **EACL 2027** is **January 19, 2027**.
+</div>
 
 
 ## Platinum
