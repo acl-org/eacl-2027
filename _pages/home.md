@@ -4,6 +4,7 @@ layout: splash
 permalink: /
 header:
   overlay_image: "/assets/images/logos/eacl_2027_banner.png"
+  og_image: "/assets/images/og-image_eacl_2027_1200.jpg"
   caption: 'Credits: Katartia Creative, from Pexels'
 excerpt: "<br/><br/>"
 ---
