@@ -19,12 +19,32 @@ For any questions regarding sponsorship, please email the EACL Sponsorship Chair
 </div>
 
 
+## Diamond
+
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; align-items: center; margin-bottom: 40px;">
+  <div class="sponsor-logo">
+    <a href="https://www.allianz.com/" target="_blank">
+      <img src="{{ '/assets/images/sponsors/allianz.png' | relative_url }}" alt="Allianz" style="max-height: 120px; width: auto;">
+    </a>
+  </div>
+</div>
+
 ## Platinum
 
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; align-items: center; margin-bottom: 40px;">
   <div class="sponsor-logo">
     <a href="https://megagon.ai/" target="_blank">
       <img src="{{ '/assets/images/sponsors/megagon-labs.png' | relative_url }}" alt="Megagon Labs" style="max-height: 150px; width: auto;">
+    </a>
+  </div>
+</div>
+
+## Academic Ally
+
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; align-items: center; margin-bottom: 40px;">
+  <div class="sponsor-logo">
+    <a href="https://www.h-its.org/" target="_blank">
+      <img src="{{ '/assets/images/sponsors/hits.png' | relative_url }}" alt="HITS gGmbH (Heidelberg Institute for Theoretical Studies)" style="max-height: 150px; width: auto;">
     </a>
   </div>
 </div>
