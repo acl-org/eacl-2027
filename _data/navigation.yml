@@ -4,6 +4,8 @@ main:
     url: /calls/papers/
   - title: "Committee"
     url: /committees/organization/
+  - title: "Registration"
+    url: /registration/
   - title: "Participants Info"
     url: /participants/visa/
   - title: "Venue/Travel"
@@ -53,11 +55,19 @@ attending:
       - title: "Contact Directory"
         url: /committees/contact-directory/
 
+registration:
+  - title: Registration
+    children:
+      - title: "Registration Information"
+        url: /registration/
+
 venue:
   - title: Venue/Travel
     children:
       - title: "Venue & Travel"
         url: /participants/venue/
+      - title: "Accommodations"
+        url: /participants/accommodations/
       - title: "About Athens"
         url: /participants/about-athens/
 

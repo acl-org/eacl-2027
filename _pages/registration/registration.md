@@ -4,290 +4,297 @@ layout: single
 permalink: /registration/
 sidebar:
   nav: "registration"
-published: false
----
-<style>
-  /* Base text adjustments */
-  body, p, li {
-    font-size: 16px !important; /* Smaller font (standard is usually 16-18px) */
-    line-height: 1.4 !important; /* Reduces space between lines */
-  }
-  
-  /* Make tables compact */
-  table {
-    font-size: 14px !important;
-    width: 100%;
-    margin-bottom: 1.5em;
-  }
-  th, td {
-    padding: 6px 10px !important; /* Reduces whitespace inside table cells */
-  }
-  
-  /* Tighten Headings */
-  h2 {
-    font-size: 1.6em !important;
-    margin-top: 1.5em !important;
-    margin-bottom: 0.5em !important;
-  }
-  h3 {
-    font-size: 1.3em !important;
-    margin-top: 1.2em !important;
-    margin-bottom: 0.5em !important;
-  }
-  
-  /* Reduce spacing around lists */
-  ul, ol {
-    margin-bottom: 10px !important;
-  }
-</style>
-
-<!-- ## Registration Tiers
-
-## Author Registration Details
-
-## Subsidies & Regional Waivers
-
-## Registration Inclusions
-
-## Membership Policies
-
-## In-Person Rates
-
-## Virtual Rates
-
-## Cancellation Policy
-
-## Code of Ethics
-
-## Anti-Harassment Policy -->
-
-<!-- ## Registration Information -->
-**Conference Dates:** March 24–29, 2026
-**Registration Link:** [Register now at https://acl.swoogo.com/eacl2026](https://acl.swoogo.com/eacl2026)
-
-<!-- > **📞 Questions?** Visit our [Complete Contact Directory](/committees/contact-directory/) for all EACL 2026 email contacts organized by category. -->
-
-We offer early and late rates to encourage early registrations. This helps us estimate the number of onsite and virtual attendees for planning space, food, beverage, supplies, and to avoid system crashes and other glitches from unexpectedly high volume with last-minute registrations.
-
-* **Presenting Author Registration:** Ends February 17, 2026 (AOE)
-* **Early Registration:** Ends February 24, 2026 (AOE)
-* **Late Registration:** Ends for In-Person and Virtual: March 23, 2026 23:59 (UTC)
-* **On-site Registration:** Will open for In-Person and Virtual on March 24–29.
-* **Conference Schedule:** [Click Here for Conference Schedule Overview](/program/)
-
+toc: true
+toc_sticky: true
+toc_label: "On this page"
 ---
 
-## Registration Tiers
+EACL 27 Registration Fees and policies are listed below. Registration is expected to open by December 18, 2026.
 
-The ACL Executive Committee has established three registration tiers. Each has an additional fee option for authors presenting papers. These fees cover the direct costs of presentation while keeping attendance more affordable for non-presenting authors and participants.
+Welcome to the registration page for the 20th Conference of the European Chapter of the Association for Computational Linguistics (EACL). EACL 2027, taking place March 9–14, 2027, in Athens, Greece.
 
-* **Industry Pricing:** For-profit organizations; highest tier; helps subsidize other categories.
-* **Academic / Regular Pricing:** Universities and research institutions; standard tier for non-students.
-* **Student Pricing:** Discounted tier for enrolled students; requires proof of status.
+Whether attending in person or virtually, this page provides information on registration categories, pricing, paper presentation registration, deadlines, and conference policies.
 
----
-<!-- ## Authors Registered Paper Presentation Fees
+Please note: Conference Registration and Paper Presentation Registration are separate requirements. (Paper registrations occur within the conference registration and is not a separate registration)
 
-(In addition to conference registration cost)
+The registration link will be added here as soon as registration opens.
+{: .notice--info}
 
-Author Register Paper (for presentation) Industrial/Non-Academic, Academic or Student. All Registration fees cover up to 2 accepted papers. Additional registration fees apply for any papers above 2. -->
-## Author Registration Details
+## Registration Dates & Deadlines
 
-### Important Deadlines for Authors
-* **Main Conference, Findings, CL/TACL, Demos, Industry & SRW papers:** February 17, 2026
-* **Workshops:** February 24, 2026 (Early registration deadline; after this, fees increase).
+| Registration Period | Deadline |
+|---|---|
+| Main Conference Author & Paper Presentation Registration Deadline (You will register your paper within your conference registration) | January 11, 2027 AOE |
+| Workshop Authors & Paper Presentation Registration Deadline (You will register your paper within your conference registration) | February 8, 2027 AOE |
+| Early Attendee Registration Deadline | February 8, 2027 AOE |
+| Late In-Person Registration | February 9 - March 8, 2027 23:59 CET |
+| Late Virtual Registration | February 9 - March 14, 2027 23:59 CET |
+| Onsite Registration (In-Person Only) | March 9 - 14, 2027 CET |
 
-### Important Notes
-* Every paper must be linked to a registered “Author Paper Presenter” (Regular or Student).
-* Papers not registered by the deadlines will be removed from the proceedings and program.
-* Every workshop paper must have one registered author to the conference.
-* Shared task papers are exempt from paying the registering paper fee.
-* Workshop acceptances announced after February 24 may be added to an existing registration.
-* Student presenters may register under the student rate.
-* All conference attendees (including presenting authors) must also be registered for the conference to access the venue or Underline platform.
+## Registration Categories
 
+**Student:** For attendees currently enrolled in an undergraduate, master’s, doctoral, or equivalent academic program. Student verification is required by uploading either a current Student ID showing the enrollment period or an official acceptance or enrollment letter from the institution.
 
-### Authors Registered Paper Presentation Fees
-*(In addition to conference registration cost)*
+**Academic:** For attendees employed by universities, colleges, government agencies, government research laboratories, nonprofit organizations, or academic research institutions, including Professors, Associate Professors, Assistant Professors, Lecturers, Postdoctoral Researchers, Research Scientists, Research Fellows, Academic Staff, and employees of nonprofit or government research institutions.
 
-Author Register Paper (for presentation) Industrial/Non-Academic, Academic or Student. All Registration fees cover up to 2 accepted papers. Additional registration fees apply for any papers above 2.
+**Industry:** For attendees employed by commercial, for-profit, private sector, or industry organizations, including AI Researchers, Research Scientists, Software Engineers, Machine Learning Engineers, Data Scientists, Product Managers, Technical Program Managers, Consultants, Directors, Executives, and other industry professionals.
 
-At least one author of each accepted paper to an ACL conference (ACL, NAACL, EACL, AACL, or EMNLP) must register their paper to present at the conference. EACL 2026 requires all Findings papers to be presented (either in person or virtually). Exceptions to the statement above:
+## In-Person Registration
 
-* Workshop shared task papers do not need to register their paper to present but if presenting must be registered for the conference.
+### Registration Options
 
-**Please note: All conference attendees must be registered to attend the conference. If an author is not registered, they will not be able to access the venue or Underline site.**
+| Full Conference Registration | Tutorial & Workshop Only Registration |
+|---|---|
+| • Main Conference<br>• Tutorials & Workshops<br>• Two scheduled refreshment breaks each day<br>• Lunch on eligible conference days<br>• Welcome Reception<br>• Conference Social Event<br>• Exhibit Area Access<br>• Conference Virtual Platform<br>• Eligible Recorded Presentations | • Admission to selected Tutorial(s) and/or Workshop(s)<br>• Two scheduled refreshment breaks each registered day<br>• Lunch each registered day<br>• Conference Virtual Platform<br>• Eligible Virtual Presentations |
 
-Note that all Paper registration fees are based on the actual hard cost to the conference.
-* **In-person Register paper fee of $200** reflects the attendees’ hard costs of food & beverage (breaks, welcome reception, and social dinner) along with meeting space, av or poster presentation equipment.
-* **Virtual Register paper fees of $100** reflect the virtual costs (internet, AV, content management, platforms).
+### Full Conference Registration Fees
 
----
+| Registration Category | Author / Presenter<br>Main through Jan. 11<br>this includes the $200 paper fee | Early<br>Through Feb. 8 | Late | Onsite |
+|---|---|---|---|---|
+| Student | $525 | $325 | $425 | $525 |
+| Academic | $850 | $650 | $800 | $950 |
+| Industry | $1,150 | $950 | $1,100 | $1,250 |
 
-## Membership Policy
-All attendees must be 2026 ACL members. Memberships had to have been purchased in December 2025 or later to be a current member. If memberships have not been paid, a balance will be due at time of registration check-in.
-* **$100:** Industry/Academic
-* **$50:** Students
+The Author/Presenter Registration requires payment of the applicable Conference Registration Fee and a separate Paper Presentation Registration Fees for up to six accepted papers. Paper registration fees are listed below.
 
-**Benefits (Jan–Dec 2026):**
-* Access to all ACL conferences without repaying membership.
-* Open access to ACL Anthology, CL Journal, TACL Journal.
-* Notifications of calls, journals, and events.
+Workshop paper authors may register at the Author / Presenter rate through the Workshop Paper Registration Deadline of February 8, 2027.
 
----
+### Tutorial & Workshop Only Registration
 
-## Registration Rates
+#### One-Day Registration
 
-## In-Person Rates
+| Registration Category | Author / Presenter | Early | Late | Onsite |
+|---|---|---|---|---|
+| Student | $275 | $75 | $100 | $125 |
+| Academic | $325 | $125 | $150 | $175 |
+| Industry | $375 | $175 | $200 | $225 |
 
-### In-Person Full Conference Rates
+#### Two-Day Registration
 
-| Category | Early (Jan 14 - Feb 24) | Late (Feb 25 - Mar 23) | Onsite (Mar 24 - Mar 29) |
-| :--- | :--- | :--- | :--- |
-| Registering Paper Industry | $1150 | $1300 | $1450 |
-| Industry | $950 | $1100 | $1250 |
-| Registering Paper Academic | $850 | $1000 | $1150 |
-| Academic | $650 | $800 | $950 |
-| Registering Paper Student | $525 | $625 | $725 |
-| Student | $325 | $425 | $525 |
+| Registration Category | Author / Presenter | Early | Late | Onsite |
+|---|---|---|---|---|
+| Student | $350 | $150 | $200 | $250 |
+| Academic | $450 | $250 | $300 | $350 |
+| Industry | $550 | $350 | $400 | $450 |
 
-### In-Person Workshops/Tutorials Rates
+Author/Presenter Registration requires payment of the applicable Tutorial or Workshop Registration Fee and a separate Paper Presentation Registration Fees for up to six accepted papers. Paper registration fees are listed below.
 
-| Category | Early (Jan 14 - Feb 24) | Late (Feb 25 - Mar 23) | Onsite (Mar 24 - Mar 29) |
-| :--- | :--- | :--- | :--- |
-| 2 Day - Registering Paper Industry | $550 | $600 | $650 |
-| 2 Day - Industry | $350 | $400 | $450 |
-| 2 Day - Registering Paper Academic | $450 | $500 | $550 |
-| 2 Day - Academic | $250 | $300 | $350 |
-| 2 Day - Registering Paper Student | $350 | $400 | $450 |
-| 2 Day - Student | $150 | $200 | $250 |
-| 1 Day - Registering Paper Industry | $375 | $400 | $425 |
-| 1 Day - Industry | $175 | $200 | $225 |
-| 1 Day - Registering Paper Academic | $325 | $350 | $375 |
-| 1 Day - Academic | $125 | $150 | $175 |
-| 1 Day - Registering Paper Student | $275 | $300 | $325 |
-| 1 Day - Student | $75 | $100 | $125 |
+## Virtual Registration
 
-## Virtual Rates
+### Registration Options
 
-### Virtual Full Conference Rates
+| Virtual Full Conference Registration | Virtual Tutorial & Workshop Only Registration |
+|---|---|
+| • Live Main Conference Sessions<br>• Eligible Tutorials & Workshops<br>• Virtual Paper Presentations<br>• Virtual Networking Opportunities<br>• Conference Virtual Platform<br>• Eligible Recorded Presentations | • Admission to selected Virtual Tutorial(s) and/or Workshop(s)<br>• Conference Virtual Platform<br>• Eligible Recorded Presentations |
 
-| Category | Early (Jan 14 - Feb 24) | Late (Feb 25 - Mar 23) | Onsite (Mar 24 - Mar 29) |
-| :--- | :--- | :--- | :--- |
-| Registering Paper Industry | $550 | $700 | $700 |
-| Industry | $450 | $600 | $600 |
-| Registering Paper Academic | $450 | $550 | $550 |
-| Academic | $350 | $450 | $450 |
-| Registering Paper Student | $250 | $350 | $350 |
-| Student | $150 | $250 | $250 |
+Availability is subject to the conference program and virtual schedule.
 
-### Virtual Workshops/Tutorials Rates
+### Virtual Full Conference Registration Fees
 
-| Category | Early (Jan 14 - Feb 24) | Late (Feb 25 - Mar 23) | Onsite (Mar 24 - Mar 29) |
-| :--- | :--- | :--- | :--- |
-| 2 Day - Registering Paper Industry | $250 | $300 | $300 |
-| 2 Day - Industry | $150 | $200 | $200 |
-| 2 Day - Registering Paper Academic | $200 | $250 | $250 |
-| 2 Day - Academic | $100 | $150 | $150 |
-| 2 Day - Registering Paper Student | $150 | $200 | $200 |
-| 2 Day - Student | $50 | $100 | $100 |
-| 1 Day - Registering Paper Industry | $175 | $200 | $200 |
-| 1 Day - Industry | $75 | $100 | $100 |
-| 1 Day - Registering Paper Academic | $150 | $175 | $175 |
-| 1 Day - Academic | $50 | $75 | $75 |
-| 1 Day - Registering Paper Student | $125 | $150 | $150 |
-| 1 Day - Student | $25 | $50 | $50 |
+| Registration Category | Author / Presenter<br>Main through Jan. 11<br>this includes the $100 paper fee | Early<br>Through Feb. 8 | Late |
+|---|---|---|---|
+| Student | $250 | $150 | $250 |
+| Academic | $450 | $350 | $450 |
+| Industry | $550 | $450 | $600 |
 
----
+The Author/Presenter Registration requires payment of the applicable Virtual Conference Registration Fee and a separate Virtual Paper Presentation Registration Fees for up to six accepted papers. Paper registration fees are listed below.
 
-<!-- ## Author Registration Details
+Workshop paper authors may register at the Author / Presenter rate through the Workshop Paper Registration Deadline of February 8, 2027.
 
-**Policy:** At least one author of each accepted paper to an ACL conference (ACL, NAACL, EACL, AACL, or EMNLP) must register their paper to present at the conference.
- -->
-<!-- ### Presentation Fees
-*(In addition to conference registration cost)*
-* **In-person:** $200
-* **Virtual:** $100
+### Virtual Tutorial & Workshop Only Registration
 
-**Note on Fees:** All Paper registration fees are based on the actual hard cost to the conference.
-* The **In-person** Register paper fee of $200 reflects the attendees’ hard costs of food & beverage (breaks, welcome reception, and social dinner) along with meeting space, AV, or poster presentation equipment.
-* The **Virtual** Register paper fees of $100 reflect the virtual costs (internet, AV, content management, platforms).
+#### Virtual One-Day Registration
 
-* **Coverage:** One fee covers up to **2 accepted papers**. Additional registration fees apply for any papers above 2.
-* **Exceptions:**
-    * **Findings papers** that are not being presented do not require registration. (All findings being presented must have 1 author register their paper to present and the presenter must also be registered for the conference.) 
-    * **Workshop shared-task papers** do not need to register their paper to present but if presenting must be registered for the conference. -->
+| Registration Category | Author / Presenter | Early | Late |
+|---|---|---|---|
+| Student | $125 | $25 | $50 |
+| Academic | $150 | $50 | $75 |
+| Industry | $175 | $75 | $100 |
 
+#### Virtual Two-Day Registration
 
+| Registration Category | Author / Presenter | Early | Late |
+|---|---|---|---|
+| Student | $150 | $50 | $100 |
+| Academic | $200 | $100 | $150 |
+| Industry | $250 | $150 | $200 |
 
----
+Author/Presenter Registration requires payment of the applicable Virtual Tutorial or Workshop Registration Fee and a separate Virtual Paper Presentation Registration Fees for up to six accepted papers. Paper registration fees are listed below.
 
-## Invited Speakers
-Invited speakers and panelists will receive a registration code. Additional invited speakers must register as attendees. ACL membership is not included.
+## Accepted Paper Information
 
----
+All individuals participating in EACL 2027 must complete either an In-Person Conference Registration or a Virtual Conference Registration.
 
-## Subsidies and Regional Waivers
-D&I subsidies remain available to offset registration and travel costs.
-* **D&I Subsidy [Application](https://forms.gle/CRcj82pSTba2WFc37) Deadline:** February 7, 2026 23:59 PM (AOE).
-* Papers with all authors in regions eligible for free/sliding-scale virtual registration may register under those terms.
-* **Student Volunteer Subsidy [Application](https://forms.gle/FQsaESw61dZGCcyX8) Deadline:** January 23, 2026 23:59 PM (AOE).
-* If you have submitted a subsidy application, please select the payment option: **“My registration has been approved by an ACL grant code.”** Grant notifications are scheduled for February 16, 2026
-* If you have been notified that your subsidy application was denied, your registration will reflect a balance due. You will be responsible for covering this amount. Please note that all outstanding balances must be paid in full to gain entry to the conference.
+Conference Registration and Paper Presentation Registration are separate requirements. (Paper registrations occur within the conference registration and is not a separate registration)
 
----
+## Paper Presentation Registration Requirements
 
-## Registration Inclusions
-
-### In-Person Main Conference Registration Includes
-* Access to all in-person and virtual sessions, plus recordings for one month post-conference.
-* Exhibition/Poster Hall access (in-person only).
-* Coffee breaks and lunch daily.
-* Welcome Reception (March 24) and Social Dinner (March 26).
-* Breakfast and other dinners are not included.
-
-### In-Person Tutorial/Workshop Only Registration Includes
-* Admission to the specific session registered (tutorial or workshop, in person and virtual).
-* Poster Hall access (in-person only).
-* Coffee breaks and lunch daily.
-* *Note: Breakfast and dinners are not included. The Welcome Reception and Social Dinner may be added to your registration for an additional fee.*
-
-### Virtual Registration Includes
-* Access to all sessions via the online platform.
-* Access to the virtual Presentation.
-* Recorded sessions are available on demand for one month.
-
-
----
-
-## Cancellation Policy
-
-The Association for Computational Linguistics (ACL) is committed to supporting our attendees while ensuring fairness and predictability in managing event registrations. Please review our cancellation and refund policy carefully before completing your registration.
-
-Registrants may switch to Virtual Attendance, and ACL will refund the difference in cost between the in-person and virtual registration categories. In the unlikely event that the conference is unable to be held in person for any reason, existing registrations will be switched to virtual attendance and ACL will refund the difference in cost between the in-person and virtual registration categories.
-
-* **≥ 1 month before conference (February 24, 2026):** Full refund less the $50 processing fee.
-* **3 weeks before conference (March 2, 2026):** $200 fee, or switch to Virtual (refund = difference in registration fees).
-* **2 weeks before conference (March 10, 2026):** No cancellations. Registration can be switched to Virtual (refund = difference in registration fees).
-* **No-shows:** No refund.
+All accepted Main Conference, Findings, Computational Linguistics (CL), Transactions of the ACL (TACL), Industry Track, Demo, and Workshop papers must be registered, and the applicable Paper Presentation Registration Fee paid by the applicable Paper Registration Deadline to remain in the conference program and proceedings.
 
 ### Exceptions
-* Written requests required with documentation for review and approval by ACL.
-* If a visa application is denied, registrants may convert their registration to Virtual Attendance. Refunds will be issued for the difference in cost, provided documentation of the denial is submitted.
 
----
+**Accepted Findings papers** that are not being presented are not required to pay the Paper Presentation Registration Fee and will remain in the proceedings. Authors attending the conference must still complete a conference registration.
 
-## Code of Ethics
+**Shared Task Workshop papers** are not required to pay the Paper Presentation Registration Fee. However, any author or designated presenter attending the conference must complete a conference registration.
 
-**Code of Ethics Policy** ACL adopts the [ACM Code of Ethics (2018)](https://www.acm.org/code-of-ethics), applied in the ACL context. Violations may result in sanctions, including removal from membership. ACL emphasizes:
-* Open exchange of ideas.
-* Respectful scientific debate.
-* Harassment-free participation for all, regardless of race, gender, age, religion, ability, sexual orientation, or identity.
+## Paper Presentation Registration Fees
 
-Harassment includes intimidation, degrading comments, stalking, unwelcome contact, or sexual attention. Misuse of complaints is also sanctionable.
+### In-Person Presentation
+
+| Number of Accepted Papers | Fee |
+|---|---|
+| 1–2 Papers | $200 |
+| 3rd Paper | $100 |
+| 4th Paper | $100 |
+| 5th Paper | $100 |
+| 6th Paper | $100 |
+
+### Virtual Presentation
+
+| Number of Accepted Papers | Fee |
+|---|---|
+| 1–2 Papers | $100 |
+| 3rd Paper | $50 |
+| 4th Paper | $50 |
+| 5th Paper | $50 |
+| 6th Paper | $50 |
+
+At least one author or designated presenter must use a qualifying conference registration to register the paper(s).
+
+A single qualifying conference registration may register a maximum of six (6) accepted papers.
+
+| Paper Type | Paper Registration Deadline |
+|---|---|
+| Main Conference papers | January 11, 2027 |
+| Workshop papers | February 8, 2027 |
+
+The presenting author or designated presenter may complete their personal conference registration after the applicable Paper Registration Deadline, provided the paper has already been registered using a qualifying conference registration.
+
+Papers that are not registered by the applicable Paper Registration Deadline will be removed from the conference program and proceedings.
+
+## ACL Membership
+
+All conference attendees must have a current 2027 ACL Membership.
+
+If you do not already have a current ACL Membership, the appropriate membership will be added during registration.
+
+## Registration Policies
+
+By registering for EACL 2027, attendees agree to comply with all applicable conference policies, including:
+
+- [Cancellation, Attendance Format Changes & Refund Policy](#cancellation-attendance-format-changes--refund-policy)
+- [Badge Use & Reprint Policy](#badge-use--reprint-policy)
+- [Paper Presentation Registration Requirements](#paper-presentation-registration-requirements)
+- [ACL Code of Ethics](#code-of-ethics)
+- [ACL Anti-Harassment Policy](#anti-harassment-policy)
+- Accessibility Assistance
+- Privacy Policy
+- [Photography & Recording Notice](#photography--recording-notice)
+
+## Cancellation, Attendance Format Changes & Refund Policy
+
+The Association for Computational Linguistics (ACL) is committed to supporting our attendees while ensuring fairness and predictability in managing event registrations. Please review our Cancellation, Change & Refund Policy carefully before completing your registration.
+
+### Change Fees
+
+A US$25 administrative change fee applies to the following registration changes:
+
+- Switching from in-person to virtual
+- Switching from virtual to in-person (if capacity allows)
+
+After February 19, 2027, presentation formats are final and no additional presentation changes will be permitted.
+
+If your visa has not yet been approved, ACL recommends registering as a Virtual Presenter. Once your visa is approved, you may request a change to In-Person Presentation, subject to conference deadlines and scheduling availability.
+
+### Cancellation Deadlines & Fees
+
+| Deadline | Cancellation and registration policy |
+|---|---|
+| On or before February 8, 2027 | Full refund less a US $50 processing fee. |
+| February 9–22, 2027 | Cancel for a US $200 cancellation fee, or convert to virtual attendance at the $25 change fee at which any balance due will be refunded. |
+| After February 22, 2027 | No cancellation, No refunds, No Presentation Changes. Registrants may convert to the equivalent virtual registration category. Downgrades and changes to a different registration product or package are prohibited. Any applicable refund is calculated using the equivalent registration category. |
+
+### Exceptions to the Refund Policy
+
+All exceptions must be submitted in writing with supporting documentation for review and approval by ACL.
+
+Visa Denials: If a visa application is denied, registrants may convert their registration to Virtual Attendance.
+
+Registration changes are permitted only between equivalent registration types. Registrants may not downgrade from one registration product to another after purchase.
+
+Refunds will be calculated using the equivalent registration category only. Registrations may not be converted to a different registration product or package.
+
+For example:
+
+Permitted
+
+- ✔ Full Conference In-Person → Full Conference Virtual
+- ✔ Tutorial & Workshop Only In-Person → Tutorial & Workshop Only Virtual
+
+Not Permitted
+
+- ✘ Full Conference In-Person → Tutorial Only Virtual
+- ✘ Full Conference In-Person → One-Day Workshop
+- ✘ Two-Day Workshop → One-Day Workshop
+- ✘ Conference Registration → Tutorial Registration
 
 ## Anti-Harassment Policy
 
-ACL 2026 strictly follows the [ACL Anti-Harassment Policy](https://www.aclweb.org/adminwiki/index.php?title=Anti-Harassment_Policy).
-* Anyone experiencing harassment may contact the **ACL Professional Conduct Committee** or **Jennifer Rachford** (available on-site at the registration desk).
-* All concerns will remain confidential, with consultation before actions are taken.
+ACL is committed to providing a professional, welcoming, inclusive, and harassment-free environment for all attendees, volunteers, exhibitors, sponsors, speakers, and staff.
+
+Harassment of any kind will not be tolerated.
+
+This includes harassment based on race, ethnicity, religion, disability, age, gender identity, sexual orientation, nationality, physical appearance, or any other protected characteristic.
+
+Anyone experiencing or witnessing harassment should immediately contact:
+
+- ACL Professional Conduct Committee
+- Donia Scott
+- Dan Bickel
+- Sally Stevenson
+- Jennifer Rachford
+- ACL Board Member
+
+The full Anti-Harassment Policy is available on the [ACL wiki](https://www.aclweb.org/adminwiki/index.php/Anti-Harassment_Policy).
+
+## Code of Ethics
+
+ACL adopts the ACM Code of Ethics.
+
+All attendees are expected to conduct themselves professionally and ethically throughout the conference.
+
+The full Code of Ethics is available on the [ACM website](https://www.acm.org/code-of-ethics).
+
+## Badge Use & Reprint Policy
+
+Conference badges are issued exclusively to the registered attendee and are non-transferable. A valid conference badge must be worn and clearly visible at all times to access conference sessions, exhibits, meal functions, networking events, and other conference activities.
+
+### Badge Use
+
+Conference badges are the property of the Association for Computational Linguistics (ACL).
+
+- Badges may not be shared, loaned, transferred, duplicated, altered, or used by anyone other than the registered attendee.
+- Badges must remain intact as issued. Altering, separating, cutting, or modifying any portion of a conference badge to permit use by more than one individual is strictly prohibited.
+- Attendees may be asked to present photo identification to verify badge ownership at any time during the conference.
+
+Lost, Forgotten, or Damaged Badges. If your badge is lost, stolen, forgotten, or damaged, please visit the Registration Desk for assistance.
+
+Additional badge replacements may be subject to a US$100 reprint fee. ACL reserves the right to verify the identity of any attendee requesting a replacement badge.
+
+### Badge Misuse
+
+Any attempt to share, transfer, alter, duplicate, or misuse a conference badge, or to provide conference access to an unregistered individual, is considered a violation of conference policy.
+
+ACL reserves the right to take appropriate action, including:
+
+- Confiscation of the badge(s)
+- Removal from the conference without refund
+- Cancellation of the attendee’s registration
+- Denial of access to conference events and activities
+- Restriction from participation in future ACL conferences
+
+## Photography & Recording Notice
+
+Conference sessions, meetings, networking events, and other conference activities may be photographed, audio recorded, video recorded, or livestreamed for conference-related purposes.
+
+By attending EACL 2027, you acknowledge that your image, voice, or likeness may appear in conference recordings, livestreams, promotional materials, or future conference publications.

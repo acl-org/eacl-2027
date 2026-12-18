@@ -78,3 +78,20 @@
     margin-left: 1rem;
   }
 }
+
+/* Tighter spacing so that all top menu tabs fit on desktop screens */
+@include breakpoint($large) {
+  /* The theme reserves 10% here, which hides tabs behind the menu button.
+     Keep only enough room for the accessibility button in the corner. */
+  .masthead__menu {
+    margin-right: 3rem;
+  }
+
+  #site-nav .visible-links .masthead__menu-item a {
+    margin: 0 0.5rem;
+  }
+
+  #site-nav .visible-links li:last-child a {
+    margin-right: 0;
+  }
+}
