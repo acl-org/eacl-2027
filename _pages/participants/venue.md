@@ -66,7 +66,7 @@ Vasilissis Sofias Avenue & Kokkali Street 1<br>
 
 ## Accommodations
 
-To be announced.
+See our list of [recommended hotels]({{ '/participants/accommodations/' | relative_url }}) near the conference venue.
 
 ## Travel to Athens
 
