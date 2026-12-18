@@ -287,7 +287,7 @@ We require all authors to have an OpenReview account to submit their papers. If 
 
 We will offer a limited number of grants to help students cover the costs of attending the SRW. The grants will cover registration fees, and may also include travel and accommodation expenses depending on the availability of funds. Candidates will be assessed based on their application package (details below).
 
-To apply for a grant, please submit your application by January 21, 2027 (AoE). The notification of grant awards will be sent out by January 28, 2027\. The application link will be provided closer to the deadline.
+To apply for a grant, please submit your application by January 21, 2027 (AoE). The notification of grant awards will be sent out by January 28, 2027\. See the [Call for SRW Grants]({{ '/calls/srw-grants/' | relative_url }}) for details and the application form.
 
 **Eligibility criteria**:
 

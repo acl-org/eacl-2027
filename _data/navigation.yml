@@ -30,6 +30,8 @@ calls:
         url: /calls/workshops/
       - title: "Student Research Workshop"
         url: /calls/srw/
+      - title: "Student Research Workshop Grants"
+        url: /calls/srw-grants/
       - title: "Diversity, Equity & Inclusion Subsidies"
         url: /calls/d-i-subsidies/
       - title: "Student Volunteers"
