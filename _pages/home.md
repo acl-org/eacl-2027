@@ -30,6 +30,11 @@ _Note: All deadlines are 11:59PM UTC-12:00 ("anywhere on Earth")._
 </div>
 
 <div class="notice--info" markdown="1">
+  <h2 id="call-for-srw-grants">Call for Student Research Workshop Grants</h2>
+  The <a href="{{ '/calls/srw-grants/' | relative_url }}">Call for Student Research Workshop Grants</a> has been published. Applications are open until January 21, 2027. Check it out for details and application instructions.
+</div>
+
+<div class="notice--info" markdown="1">
   <h2 id="call-for-bof">Call for Shared Interest and Affinity Group Events (BoF)</h2>
   The <a href="{{ '/calls/bof/' | relative_url }}">Call for Shared Interest and Affinity Group Events</a> (also known as Birds-of-a-Feather events) has been published. Applications are open until December 30, 2026. Check it out for details and application instructions.
 </div>
