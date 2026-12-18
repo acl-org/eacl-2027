@@ -64,10 +64,6 @@ Vasilissis Sofias Avenue & Kokkali Street 1<br>
 
 [Visit the Official Megaron Website](https://www.megaron.gr/en/international-conference-centre/)
 
-## Accommodations
-
-See our list of [recommended hotels]({{ '/participants/accommodations/' | relative_url }}) near the conference venue.
-
 ## Travel to Athens
 
 ### Major Airport - Athens International Airport (ATH) — Eleftherios Venizelos
