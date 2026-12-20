@@ -30,6 +30,11 @@ _Note: All deadlines are 11:59PM UTC-12:00 ("anywhere on Earth")._
 </div>
 
 <div class="notice--info" markdown="1">
+  <h2 id="registration-open">Registration is Open</h2>
+  Registration for EACL 2027 is now open: <a href="https://acl.swoogo.com/2027eacl">register now</a>. Main conference authors must register their papers by January 11, 2027, and early registration closes on February 8, 2027. See the <a href="{{ '/registration/' | relative_url }}">Registration page</a> for fees and policies.
+</div>
+
+<div class="notice--info" markdown="1">
   <h2 id="call-for-srw-grants">Call for Student Research Workshop Grants</h2>
   The <a href="{{ '/calls/srw-grants/' | relative_url }}">Call for Student Research Workshop Grants</a> has been published. Applications are open until January 21, 2027. Check it out for details and application instructions.
 </div>

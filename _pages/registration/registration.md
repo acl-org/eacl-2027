@@ -9,16 +9,13 @@ toc_sticky: true
 toc_label: "On this page"
 ---
 
-EACL 27 Registration Fees and policies are listed below. Registration is expected to open by December 18, 2026.
+EACL 27 Registration Fees and policies are listed below. [**Register Now for EACL 27**](https://acl.swoogo.com/2027eacl)
 
 Welcome to the registration page for the 20th Conference of the European Chapter of the Association for Computational Linguistics (EACL). EACL 2027, taking place March 9–14, 2027, in Athens, Greece.
 
 Whether attending in person or virtually, this page provides information on registration categories, pricing, paper presentation registration, deadlines, and conference policies.
 
 Please note: Conference Registration and Paper Presentation Registration are separate requirements. (Paper registrations occur within the conference registration and is not a separate registration)
-
-The registration link will be added here as soon as registration opens.
-{: .notice--info}
 
 ## Registration Dates & Deadlines
 
