@@ -1,12 +1,12 @@
 ---
-title: "Call for Virtual Registration Subsidies"
+title: "Call for Virtual Registration Subsidies for Non-Authors"
 layout: single
 permalink: /calls/virtual-subsidies/
 sidebar:
   nav: calls
 toc: true
 toc_sticky: true
-published: false
+published: true
 ---
 
 Discounted/sliding scale virtual registration is intended to make ACL events accessible to researchers who otherwise would be unable to participate. The criteria for selection for financial aid will include your:
@@ -25,19 +25,19 @@ Given prioritization for those in greatest financial need, except in the case of
 
 ## Instructions
 
-Applicants should fill out [the Virtual Registration Subsidies Application form](https://forms.gle/KTS4cVmnN9qGjRxb8) before **February 27, 2026, 23:59 (AoE)**. Please read the information carefully to help you fill in the form.
+Applicants should fill out the [Discounted Virtual Registration Waiver Application Form](https://forms.cloud.microsoft/e/KSQd4jdqa0) before **February 1, 2027, 23:59 (UTC-12:00 “Anywhere on Earth”)**. Please read the information carefully to help you fill in the form.
 
 ## Application and Notification Deadlines
 
-All deadlines are 11:59 pm UTC -12h (“anywhere on Earth”).
+All deadlines are 23:59 UTC-12:00 (“anywhere on Earth”).
 
-* **Application Deadline:** February 27, 2026, 23:59 (AoE)
-* **Notification Deadline:** March 02, 2026, 23:59 (AoE)
+* **Application Deadline:** February 1, 2027
+* **Notification Deadline:** February 24, 2027
 
 ## Notification of Acceptance
 
-Applicants will be notified on (or before) March 2, 2026, 23:59 (AoE). We aim to send all the notifications by the deadline above. Please be patient and wait for our email as we will notify you as soon as we can, and no matter what the response is.
+Applicants will be notified on (or before) February 24, 2027, 23:59 (AoE). We aim to send all the notifications by the deadline above. Please be patient and wait for our email as we will notify you as soon as we can, and no matter what the response is.
 
 ## Contact
 
-EACL 2026 Diversity, Equity and Inclusion team: [eacl2026deichairs@gmail.com](mailto:eacl2026deichairs@gmail.com)
+EACL 2027 Diversity, Equity and Inclusion team: [eacl2027.deichairs@gmail.com](mailto:eacl2027.deichairs@gmail.com)

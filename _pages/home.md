@@ -30,6 +30,11 @@ _Note: All deadlines are 11:59PM UTC-12:00 ("anywhere on Earth")._
 </div>
 
 <div class="notice--info" markdown="1">
+  <h2 id="call-for-virtual-registration-subsidies">Call for Virtual Registration Subsidies for Non-Authors</h2>
+  The <a href="{{ '/calls/virtual-subsidies/' | relative_url }}">Call for Virtual Registration Subsidies for Non-Authors</a> has been published. Applications are open until February 1, 2027. Please do not register for the conference until you hear back about your application. Check it out for details and application instructions.
+</div>
+
+<div class="notice--info" markdown="1">
   <h2 id="registration-open">Registration is Open</h2>
   Registration for EACL 2027 is now open: <a href="https://acl.swoogo.com/2027eacl">register now</a>. Main conference authors must register their papers by January 11, 2027, and early registration closes on February 8, 2027. See the <a href="{{ '/registration/' | relative_url }}">Registration page</a> for fees and policies.
 </div>
