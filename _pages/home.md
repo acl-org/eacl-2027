@@ -30,6 +30,11 @@ _Note: All deadlines are 11:59PM UTC-12:00 ("anywhere on Earth")._
 </div>
 
 <div class="notice--info" markdown="1">
+  <h2 id="athens-half-marathon">Run Athens with EACL 2027!</h2>
+  Join the EACL & NCSR Demokritos running team at the Athens Half Marathon or the 5 km race on Sunday, March 7, 2027. Register through the conference registration form by January 8, 2027. See the <a href="{{ '/participants/half-marathon/' | relative_url }}">March 7th 1/2 Marathon & 5K page</a> for fees and details.
+</div>
+
+<div class="notice--info" markdown="1">
   <h2 id="call-for-virtual-registration-subsidies">Call for Virtual Registration Subsidies for Non-Authors</h2>
   The <a href="{{ '/calls/virtual-subsidies/' | relative_url }}">Call for Virtual Registration Subsidies for Non-Authors</a> has been published. Applications are open until February 1, 2027. Please do not register for the conference until you hear back about your application. Check it out for details and application instructions.
 </div>
