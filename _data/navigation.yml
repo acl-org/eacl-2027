@@ -54,6 +54,8 @@ attending:
     children:
       - title: Visa
         url: /participants/visa/
+      - title: "March 7th 1/2 Marathon & 5K"
+        url: /participants/half-marathon/
       - title: "FAQ"
         url: https://docs.google.com/document/d/17LE0yQfcvaRTAKy4KDryXaBrGGtHreIf/preview
       - title: "Contact Directory"
